@@ -1,0 +1,237 @@
+﻿@page
+@model portfolio.Pages.contactModel
+
+@{
+    ViewData["Title"] = "Contact - Michael M Joyous";
+}
+
+<div class="container py-5">
+    <div class="row">
+        <!-- Left Column: Contact Form -->
+        <div class="col-lg-8 mb-5 mb-lg-0">
+            <h1 class="display-5 mb-4">Get In Touch</h1>
+            <p class="lead mb-5">Have a project in mind? Looking to collaborate? Feel free to reach out!</p>
+            
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4 p-md-5">
+                    <form id="contactForm" method="post">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="name" class="form-label">Your Name *</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject *</label>
+                            <input type="text" class="form-control" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="newsletter" name="newsletter">
+                            <label class="form-check-label" for="newsletter">Subscribe to my newsletter for tech updates</label>
+                        </div>
+                        
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <button type="reset" class="btn btn-outline-secondary me-2">Clear Form</button>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane me-2"></i>Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Right Column: Contact Info -->
+        <div class="col-lg-4">
+            <div class="sticky-top" style="top: 20px;">
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-body">
+                        <h4 class="card-title mb-4"><i class="fas fa-info-circle text-primary me-2"></i>Contact Information</h4>
+                        
+                        <div class="contact-info-item mb-4">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-envelope fa-lg text-primary"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Email</h6>
+                                    <p class="mb-0">
+                                        <a href="mailto:skillopp05@gmail.com" class="text-decoration-none">skillopp05@gmail.com</a>
+                                    </p>
+                                    <small class="text-muted">Typically responds within 24 hours</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item mb-4">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-phone fa-lg text-primary"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Phone</h6>
+                                    <p class="mb-0">+27 (0) 69 262 9422</p>
+                                    <small class="text-muted">Available Mon-Fri, 9AM-6PM SAST</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item mb-4">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-map-marker-alt fa-lg text-primary"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Location</h6>
+                                    <p class="mb-0">Johannesburg, South Africa</p>
+                                    <small class="text-muted">Open to remote and hybrid opportunities</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-clock fa-lg text-primary"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Availability</h6>
+                                    <p class="mb-0">Immediate</p>
+                                    <small class="text-muted">Full-time, contract, or freelance</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3"><i class="fas fa-briefcase text-primary me-2"></i>Looking For</h5>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Full-time Positions</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Contract Work</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Technical Consultancy</li>
+                            <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Open Source Collaboration</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Mentorship Opportunities</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3"><i class="fas fa-share-alt text-primary me-2"></i>Connect With Me</h5>
+                        <div class="social-links d-flex justify-content-center">
+                            <a href="https://linkedin.com/in/michael-m-joyous" target="_blank" class="btn btn-outline-primary btn-lg me-3">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com/brooklyn-rgb" target="_blank" class="btn btn-outline-dark btn-lg me-3">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://twitter.com/yourprofile" target="_blank" class="btn btn-outline-info btn-lg">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Response Time Card -->
+                <div class="alert alert-info mt-4" role="alert">
+                    <i class="fas fa-info-circle me-2"></i>
+                    <strong>Quick Response:</strong> I aim to respond to all inquiries within 24 hours.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Contact Form Processing -->
+@section Scripts {
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simple validation
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !email || !subject || !message) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Show loading state
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending...';
+            submitBtn.disabled = true;
+            
+            // Simulate form submission
+            setTimeout(() => {
+                // In a real application, you would send this to your server
+                // For now, we'll just show a success message
+                alert('Thank you for your message! I\'ll get back to you soon.');
+                
+                // Reset form
+                this.reset();
+                
+                // Reset button
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Log to console (for demo)
+                console.log('Contact Form Submitted:', {
+                    name, email, subject, message
+                });
+                
+            }, 1500);
+        });
+    </script>
+}
+
+<style>
+    .contact-info-item {
+        padding: 10px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .contact-info-item:last-child {
+        border-bottom: none;
+    }
+    
+    .contact-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #f8f9fa;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .social-links .btn {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .form-control:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+</style>

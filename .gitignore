@@ -1,0 +1,32 @@
+# .NET
+bin/
+obj/
+*.csproj.user
+*.user
+*.suo
+*.cache
+*.vs/
+.vs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+appsettings.Development.json
+*.db
+*.sqlite
+__pycache__/
+node_modules/
+packages/
+
+# Build
+publish/
+Release/
+Debug/

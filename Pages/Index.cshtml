@@ -1,0 +1,354 @@
+﻿@page
+@model PortfolioApp.Pages.IndexModel
+@{
+    ViewData["Title"] = "Michael M Joyous - Senior Software Developer";
+}
+
+<!-- Link to external CSS -->
+<link rel="stylesheet" href="~/css/portfolio.css" asp-append-version="true" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+<!-- Hero Section -->
+<section class="hero-section py-5 bg-dark text-white">
+    <div class="container">
+
+        <div class="row align-items-center">
+            <div class="profile-avatar-wrapper mx-auto" style="width: 200px; height: 200px;">
+                <img src="~/images/profile/avatar.png"
+                     class="profile-avatar rounded-circle w-100 h-100"
+                     alt="Michael Joyous"
+                     style="object-fit: cover;">
+            </div>
+            
+            <div class="col-lg-10">
+                <h1 class="display-4 fw-bold mb-2">Michael M Joyous</h1>
+                <h2 class="h3 mb-3 text-primary">Senior Software Developer & Full-Stack Engineer</h2>
+                <p class="lead mb-4">10+ Years Experience | Johannesburg, South Africa | Open to Remote & Hybrid Opportunities</p>
+                <div class="contact-info mb-4">
+                    <p class="mb-2">
+                        <i class="fas fa-envelope me-2"></i>skillopp05@gmail.com
+                        <span class="mx-3">|</span>
+                        <i class="fas fa-phone me-2"></i>+27 (0) 69 262 9422
+                        <span class="mx-3">|</span>
+                        <i class="fab fa-linkedin me-2"></i>
+                        <a href="https://linkedin.com/in/michael-m-joyous" target="_blank" class="text-white text-decoration-none">linkedin.com/in/michael-m-joyous</a>
+                    </p>
+                    <p>
+                        <i class="fab fa-github me-2"></i>
+                        <a href="https://github.com/brooklyn-rgb" target="_blank" class="text-white text-decoration-none">github.com/brooklyn-rgb</a>
+                    </p>
+                </div>
+                <div class="hero-badges">
+                    <span class="badge bg-primary me-2 mb-2">Python Expert</span>
+                    <span class="badge bg-primary me-2 mb-2">.NET Core</span>
+                    <span class="badge bg-primary me-2 mb-2">React/Next.js</span>
+                    <span class="badge bg-primary me-2 mb-2">React Native</span>
+                    <span class="badge bg-primary me-2 mb-2">Flutter</span>
+                    <span class="badge bg-primary me-2 mb-2">AWS</span>
+                    <span class="badge bg-primary me-2 mb-2">Docker</span>
+                    <span class="badge bg-primary me-2 mb-2">Azure</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Professional Summary -->
+<section class="summary-section py-5">
+    <div class="container">
+        <h2 class="section-title mb-4">Professional Summary</h2>
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <p class="card-text">
+                    Senior Software Developer with over 10 years of experience delivering scalable, high-performance
+                    web, mobile, and backend systems. Strong expertise in Python and C#/.NET, with extensive full-stack
+                    experience using React, Next.js, React Native, and Flutter. Proven success in dashboard
+                    development, web scraping, system automation, and payment API integrations (PayFast, Stripe,
+                    PayPal). Adept at clean architecture, asynchronous programming, and cloud-native development.
+                    Recognized for clear communication, mentorship, and the ability to translate business requirements
+                    into reliable technical solutions.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Technical Skills -->
+<section class="skills-section py-5 bg-light">
+    <div class="container">
+        <h2 class="section-title mb-4">Technical Skills</h2>
+
+        <div class="row">
+            <!-- Languages -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary"><i class="fas fa-code me-2"></i>Languages</h5>
+                        <div class="skill-tags">
+                            <span class="badge bg-secondary me-1 mb-1">Python (Expert)</span>
+                            <span class="badge bg-secondary me-1 mb-1">C# (10/11+)</span>
+                            <span class="badge bg-secondary me-1 mb-1">JavaScript</span>
+                            <span class="badge bg-secondary me-1 mb-1">TypeScript</span>
+                            <span class="badge bg-secondary me-1 mb-1">C++</span>
+                            <span class="badge bg-secondary me-1 mb-1">Java</span>
+                            <span class="badge bg-secondary me-1 mb-1">SQL</span>
+                            <span class="badge bg-secondary me-1 mb-1">HTML/CSS</span>
+                            <span class="badge bg-secondary me-1 mb-1">Bash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- C# & .NET -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary"><i class="fab fa-microsoft me-2"></i>C# & .NET Development</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i><strong>Platforms:</strong> .NET 6/7+, .NET Core, .NET Framework</li>
+                            <li><i class="fas fa-check text-success me-2"></i><strong>Web:</strong> ASP.NET Core MVC, Web API, Razor Pages, Blazor</li>
+                            <li><i class="fas fa-check text-success me-2"></i><strong>Desktop:</strong> WPF, WinForms, UWP</li>
+                            <li><i class="fas fa-check text-success me-2"></i><strong>ORM:</strong> Entity Framework Core, EF 6</li>
+                            <li><i class="fas fa-check text-success me-2"></i><strong>Architecture:</strong> Clean Architecture, SOLID, OOP</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frontend & Mobile -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary"><i class="fas fa-mobile-alt me-2"></i>Frontend & Mobile</h5>
+                        <div class="skill-tags">
+                            <span class="badge bg-info me-1 mb-1">React</span>
+                            <span class="badge bg-info me-1 mb-1">Next.js</span>
+                            <span class="badge bg-info me-1 mb-1">React Native</span>
+                            <span class="badge bg-info me-1 mb-1">Flutter</span>
+                            <span class="badge bg-info me-1 mb-1">Blazor</span>
+                            <span class="badge bg-info me-1 mb-1">Chart.js</span>
+                            <span class="badge bg-info me-1 mb-1">D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend & APIs -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary"><i class="fas fa-server me-2"></i>Backend & APIs</h5>
+                        <div class="skill-tags">
+                            <span class="badge bg-success me-1 mb-1">Django</span>
+                            <span class="badge bg-success me-1 mb-1">Flask</span>
+                            <span class="badge bg-success me-1 mb-1">FastAPI</span>
+                            <span class="badge bg-success me-1 mb-1">REST APIs</span>
+                            <span class="badge bg-success me-1 mb-1">GraphQL</span>
+                            <span class="badge bg-success me-1 mb-1">Microservices</span>
+                            <span class="badge bg-success me-1 mb-1">PayFast</span>
+                            <span class="badge bg-success me-1 mb-1">Stripe</span>
+                            <span class="badge bg-success me-1 mb-1">PayPal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Databases & Cloud -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary"><i class="fas fa-database me-2"></i>Databases & Cloud</h5>
+                        <div class="skill-tags">
+                            <span class="badge bg-warning me-1 mb-1">PostgreSQL</span>
+                            <span class="badge bg-warning me-1 mb-1">MySQL</span>
+                            <span class="badge bg-warning me-1 mb-1">MongoDB</span>
+                            <span class="badge bg-warning me-1 mb-1">Redis</span>
+                            <span class="badge bg-warning me-1 mb-1">AWS EC2/S3</span>
+                            <span class="badge bg-warning me-1 mb-1">Azure</span>
+                            <span class="badge bg-warning me-1 mb-1">Docker</span>
+                            <span class="badge bg-warning me-1 mb-1">Kubernetes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools & Testing -->
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title text-primary"><i class="fas fa-tools me-2"></i>Tools & Testing</h5>
+                        <div class="skill-tags">
+                            <span class="badge bg-dark me-1 mb-1">xUnit/NUnit</span>
+                            <span class="badge bg-dark me-1 mb-1">Pytest</span>
+                            <span class="badge bg-dark me-1 mb-1">Selenium</span>
+                            <span class="badge bg-dark me-1 mb-1">GitHub Actions</span>
+                            <span class="badge bg-dark me-1 mb-1">Jenkins</span>
+                            <span class="badge bg-dark me-1 mb-1">Serilog</span>
+                            <span class="badge bg-dark me-1 mb-1">Terraform</span>
+                            <span class="badge bg-dark me-1 mb-1">Power BI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Professional Experience -->
+<section class="experience-section py-5">
+    <div class="container">
+        <h2 class="section-title mb-4">Professional Experience</h2>
+
+        <div class="timeline">
+            <!-- Current Role -->
+            <div class="timeline-item mb-5">
+                <div class="timeline-date">2019 – Present</div>
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title">Senior Software Developer (Python & Full-Stack)</h4>
+                        <h5 class="card-subtitle text-primary mb-3">TechSolutions Ltd. | Kampala, Uganda</h5>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="fas fa-rocket text-primary me-2"></i>Redesigned legacy payment systems integrating PayFast, Stripe, and PayPal, improving throughput by 40%</li>
+                            <li class="list-group-item"><i class="fas fa-rocket text-primary me-2"></i>Designed and maintained C#/.NET applications using ASP.NET Core, Web API, EF Core, clean architecture</li>
+                            <li class="list-group-item"><i class="fas fa-rocket text-primary me-2"></i>Built real-time analytics dashboards using React and Next.js, processing over 1M data points daily</li>
+                            <li class="list-group-item"><i class="fas fa-rocket text-primary me-2"></i>Developed React Native mobile applications, increasing client engagement by 25%</li>
+                            <li class="list-group-item"><i class="fas fa-rocket text-primary me-2"></i>Implemented CI/CD pipelines and automated testing, reducing production bugs by 60%</li>
+                            <li class="list-group-item"><i class="fas fa-rocket text-primary me-2"></i>Mentored junior developers and led technical knowledge-sharing sessions</li>
+                            <li class="list-group-item"><i class="fas fa-rocket text-primary me-2"></i>Contributed to Flutter-based cross-platform prototypes and MVPs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Previous Role -->
+            <div class="timeline-item mb-5">
+                <div class="timeline-date">2015 – 2019</div>
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title">Python Developer</h4>
+                        <h5 class="card-subtitle text-primary mb-3">DataSystems Africa | Nairobi, Kenya</h5>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="fas fa-chart-line text-primary me-2"></i>Developed financial data pipelines using Pandas and Airflow</li>
+                            <li class="list-group-item"><i class="fas fa-chart-line text-primary me-2"></i>Designed REST APIs handling 10,000+ daily requests with 99.9% uptime</li>
+                            <li class="list-group-item"><i class="fas fa-chart-line text-primary me-2"></i>Assisted in React-based dashboard development for client reporting</li>
+                            <li class="list-group-item"><i class="fas fa-chart-line text-primary me-2"></i>Integrated machine learning models for predictive analytics</li>
+                            <li class="list-group-item"><i class="fas fa-chart-line text-primary me-2"></i>Collaborated closely with clients to gather requirements and deliver solutions</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- First Role -->
+            <div class="timeline-item">
+                <div class="timeline-date">2014 – 2015</div>
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title">Junior Python Developer</h4>
+                        <h5 class="card-subtitle text-primary mb-3">Innovate Uganda | Kampala, Uganda</h5>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="fas fa-seedling text-primary me-2"></i>Built Django web applications for agricultural management systems</li>
+                            <li class="list-group-item"><i class="fas fa-seedling text-primary me-2"></i>Implemented automated reporting and data visualization tools</li>
+                            <li class="list-group-item"><i class="fas fa-seedling text-primary me-2"></i>Produced technical documentation to support scalability and onboarding</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Education & Certifications -->
+<section class="education-section py-5 bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-primary"><i class="fas fa-graduation-cap me-2"></i>Education</h4>
+                        <h5 class="card-subtitle mb-3">Bachelor of Science in Computer Science</h5>
+                        <p class="card-text"><i class="fas fa-university me-2"></i>Makerere University | 2010 – 2014</p>
+                        <p><strong><i class="fas fa-award me-2"></i>First Class Honors</strong></p>
+                        <p class="fst-italic"><i class="fas fa-file-alt me-2"></i>Thesis: Optimizing Python Web Applications for Performance and Scalability</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-primary"><i class="fas fa-certificate me-2"></i>Certifications</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-3">
+                                <h5><i class="fab fa-docker text-primary me-2"></i>Docker Certified Associate</h5>
+                                <p class="text-muted mb-0">2019</p>
+                            </li>
+                            <li>
+                                <h5><i class="fab fa-aws text-primary me-2"></i>AWS Developer Associate</h5>
+                                <p class="text-muted mb-0">2021</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section py-5 bg-dark text-white">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <h2 class="section-title mb-4">Get In Touch</h2>
+                <p class="lead mb-4">Interested in working together? I'm open to new opportunities and collaborations.</p>
+                <div class="contact-links">
+                    <a href="mailto:skillopp05@gmail.com" class="btn btn-primary btn-lg me-3 mb-3">
+                        <i class="fas fa-envelope me-2"></i>Email Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/michael-m-joyous-0003573a2/" target="_blank" class="btn btn-outline-light btn-lg me-3 mb-3">
+                        <i class="fab fa-linkedin me-2"></i>LinkedIn
+                    </a>
+                    <a href="https://github.com/brooklyn-rgb" target="_blank" class="btn btn-outline-light btn-lg mb-3">
+                        <i class="fab fa-github me-2"></i>GitHub
+                    </a>
+                </div>
+                <div class="mt-4">
+                    <p class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>Johannesburg, South Africa</p>
+                    <p class="mb-0"><i class="fas fa-clock me-2"></i>Available for Remote & Hybrid Positions</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Optional: Add a simple footer -->
+<footer class="py-3 bg-black text-white text-center">
+    <div class="container">
+        <p class="mb-0"></p>
+        <p class="small mb-0">Engineering modern applications with ASP.NET Core MVC & Razor Pages, React and React Native, Python data structures and system applications, complemented by CEH cybersecurity knowledge.</p>
+    </div>
+</footer>
+
+<!-- Optional: Back to top button -->
+<button id="backToTop" class="btn btn-primary rounded-circle position-fixed" style="bottom: 20px; right: 20px; width: 50px; height: 50px; display: none;">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+    // Simple back to top functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        const backToTopButton = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.style.display = 'block';
+            } else {
+                backToTopButton.style.display = 'none';
+            }
+        });
+
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    });
+</script>

@@ -1,0 +1,236 @@
+﻿@page
+@model portfolio.Pages.aboutModel
+@{
+    ViewData["Title"] = "About Me - Michael M Joyous";
+}
+
+<div class="container py-5">
+    <div class="row">
+        <!-- Left Column: Image & Quick Facts -->
+        <div class="col-lg-4 mb-5 mb-lg-0">
+            <div class="card shadow-sm border-0">
+                <div class="card-body text-center">
+                    <div class="profile-image-wrapper mb-4">
+                        <div class="profile-image mx-auto rounded-circle bg-primary d-flex align-items-center justify-content-center" 
+                             style="width: 200px; height: 200px;">
+                            <span class="display-3 text-white">MJ</span>
+                        </div>
+                    </div>
+                    
+                    <h4 class="card-title">Michael M Joyous</h4>
+                    <p class="text-muted">Senior Full-Stack Developer</p>
+                    
+                    <hr>
+                    
+                    <div class="quick-facts">
+                        <div class="fact-item mb-3">
+                            <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                            <strong>Location:</strong> Johannesburg, SA
+                        </div>
+                        <div class="fact-item mb-3">
+                            <i class="fas fa-briefcase text-primary me-2"></i>
+                            <strong>Experience:</strong> 10+ Years
+                        </div>
+                        <div class="fact-item mb-3">
+                            <i class="fas fa-graduation-cap text-primary me-2"></i>
+                            <strong>Education:</strong> BSc Computer Science
+                        </div>
+                        <div class="fact-item mb-3">
+                            <i class="fas fa-language text-primary me-2"></i>
+                            <strong>Languages:</strong> English, Swahili
+                        </div>
+                        <div class="fact-item mb-3">
+                            <i class="fas fa-clock text-primary me-2"></i>
+                            <strong>Availability:</strong> Open to Opportunities
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/michael-m-joyous" target="_blank" class="btn btn-outline-primary btn-sm me-2">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/brooklyn-rgb" target="_blank" class="btn btn-outline-dark btn-sm me-2">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:skillopp05@gmail.com" class="btn btn-outline-success btn-sm">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Right Column: Detailed About -->
+        <div class="col-lg-8">
+            <h1 class="display-5 mb-4">About Me</h1>
+            
+            <div class="about-section mb-5">
+                <h3 class="mb-3"><i class="fas fa-user-tie text-primary me-2"></i>Professional Journey</h3>
+                <p>
+                    I'm a Senior Software Developer with over a decade of experience in building scalable, 
+                    high-performance applications. My journey began at Makerere University where I graduated 
+                    with First Class Honors in Computer Science, and since then I've been passionate about 
+                    solving complex problems through technology.
+                </p>
+                <p>
+                    Over the years, I've developed expertise across the full stack - from Python and C#/.NET 
+                    backends to React and mobile frontends. I specialize in creating systems that are not only 
+                    functional but also maintainable, scalable, and performant.
+                </p>
+            </div>
+            
+            <!-- Philosophy -->
+            <div class="about-section mb-5">
+                <h3 class="mb-3"><i class="fas fa-lightbulb text-primary me-2"></i>My Philosophy</h3>
+                <div class="card bg-light border-0">
+                    <div class="card-body">
+                        <p class="card-text fst-italic">
+                            "Great software is built through clean code, clear communication, and continuous learning. 
+                            I believe in writing code that not only works but is also easy to understand, test, and maintain."
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Specializations -->
+            <div class="about-section mb-5">
+                <h3 class="mb-3"><i class="fas fa-star text-primary me-2"></i>Specializations</h3>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fas fa-code text-primary me-2"></i>.NET Development</h5>
+                                <p class="card-text">ASP.NET Core, Web API, Blazor, Entity Framework, Clean Architecture</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fab fa-python text-primary me-2"></i>Python Development</h5>
+                                <p class="card-text">FastAPI, Django, Flask, Data Pipelines, Web Scraping, Automation</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fab fa-react text-primary me-2"></i>Frontend Development</h5>
+                                <p class="card-text">React, Next.js, TypeScript, Chart.js, Responsive Design</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fas fa-mobile-alt text-primary me-2"></i>Mobile Development</h5>
+                                <p class="card-text">React Native, Flutter, Cross-platform, PWA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Work Approach -->
+            <div class="about-section mb-5">
+                <h3 class="mb-3"><i class="fas fa-cogs text-primary me-2"></i>Work Approach</h3>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="text-center p-3">
+                            <div class="icon-circle mb-3">
+                                <i class="fas fa-comments fa-2x text-primary"></i>
+                            </div>
+                            <h5>Clear Communication</h5>
+                            <p class="small">Translating business needs into technical solutions</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="text-center p-3">
+                            <div class="icon-circle mb-3">
+                                <i class="fas fa-chart-line fa-2x text-primary"></i>
+                            </div>
+                            <h5>Performance Focus</h5>
+                            <p class="small">Building scalable and optimized applications</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="text-center p-3">
+                            <div class="icon-circle mb-3">
+                                <i class="fas fa-users fa-2x text-primary"></i>
+                            </div>
+                            <h5>Team Collaboration</h5>
+                            <p class="small">Mentoring and working effectively in teams</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Certifications -->
+            <div class="about-section">
+                <h3 class="mb-3"><i class="fas fa-certificate text-primary me-2"></i>Certifications</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="mb-1">Docker Certified Associate</h6>
+                                        <p class="text-muted small mb-0">Issued: 2019</p>
+                                    </div>
+                                    <i class="fab fa-docker fa-2x text-primary"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="mb-1">AWS Developer Associate</h6>
+                                        <p class="text-muted small mb-0">Issued: 2021</p>
+                                    </div>
+                                    <i class="fab fa-aws fa-2x text-primary"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .profile-image {
+        border: 5px solid white;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    
+    .icon-circle {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background: #f8f9fa;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+    }
+    
+    .fact-item {
+        display: flex;
+        align-items: center;
+    }
+    
+    .about-section {
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .about-section:last-child {
+        border-bottom: none;
+    }
+</style>
